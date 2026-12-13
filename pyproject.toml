@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langcomp"
+version = "0.1.0"
+description = "Age-structured Abrams-Strogatz model: does delayed parenthood change the conditions for language coexistence?"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Nathan Fairclough" },
+    { name = "Edward Schuster Bruce" },
+]
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

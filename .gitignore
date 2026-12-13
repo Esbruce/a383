@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.ipynb_checkpoints/
+
+# LaTeX build files (paper/writeup.pdf is kept)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# Raw data is not redistributed: see data/README.md
+data/raw/
+
+# Personal notes
+supervisor_grilling_prompt.md
+supervisor_notes.md

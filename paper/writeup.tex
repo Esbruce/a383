@@ -1,0 +1,107 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=1.5cm,top=1.3cm,bottom=1.5cm]{geometry}
+\usepackage{mathptmx}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{lettrine}
+\usepackage{xcolor}
+
+\definecolor{natblue}{RGB}{0,84,147}
+\setlength{\columnsep}{0.45cm}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+\renewcommand{\baselinestretch}{1.0}
+\newcommand{\refn}[1]{\textsuperscript{#1}}
+\newcommand{\Ep}{E_{\mathrm p}}
+\newcommand{\Ew}{E_{\mathrm w}}
+\newcommand{\Ei}{E_{\mathrm i}}
+
+\begin{document}
+\fontsize{9}{11}\selectfont
+
+\noindent{\sffamily\bfseries\color{natblue}\fontsize{15}{17}\selectfont brief communications}\par
+\vspace{2pt}\noindent\rule{\textwidth}{1.2pt}\par
+\vspace{6pt}
+
+\begin{figure}[!b]
+\vspace{4pt}\noindent\rule{\textwidth}{0.4pt}\par\vspace{4pt}
+\noindent\begin{minipage}[t]{0.25\textwidth}
+\vspace{0pt}
+\fontsize{7.5}{9}\selectfont\sffamily
+\textbf{Figure 1} Delayed parenthood and the fate of a language. \textbf{a}, UK women born 1959--1982: completed fertility by age 40 (black) and mean age at childbearing by age 40 (orange)\refn{3}. \textbf{b}, $a=1.31$: the starting share of A speakers that A needs in order to win, with every stage starting at the same proportion (green; shading shows the outcome), and the parents' proportion at the saddle (purple), against the mean age of a parent at a birth, $\Ep$. Dotted line, equal status in every stage. Vertical lines, UK values for 1970 and 2023\refn{4}. \textbf{c}, $a=a_{\mathrm b}=0.7$: the stable mixed state. \textbf{d}, change in the starting share A needs between $\Ep=26.8$ and $30.9$ for other parameter values; the last two rows give status 0.65 to childhood or to the parental stage instead of the pre-parental stage. Unless stated, $c=(0.30,0.15,0.08,0.03)$\,yr$^{-1}$, $s=(0.5,0.65,0.5,0.5)$, $s_{\mathrm b}=0.5$, $a_{\mathrm b}=1.31$, $\Ei=12$, $D_3=7.4$\,yr and $L=80$\,yr.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.73\textwidth}
+\vspace{0pt}
+\includegraphics[width=\textwidth]{figure1.pdf}
+\end{minipage}
+\end{figure}
+
+\begin{multicols}{3}
+
+
+\noindent{\sffamily\bfseries\color{natblue}\fontsize{8.5}{10}\selectfont Linguistics}\par
+\vspace{3pt}
+{\raggedright\noindent\sffamily\bfseries\fontsize{19}{21}\selectfont Later parenthood can tip the balance between languages\par}
+\vspace{8pt}
+
+\lettrine[lines=3,findent=2pt,nindent=0pt]{\textbf{P}}{eople} in countries such as the United Kingdom now have their children years later than a generation ago, yet end up with about as many. Here we extend the Abrams--Strogatz model of language competition\refn{1} to a population with life stages and show that this change in timing alone, with lifetime fertility held fixed, can move the threshold that decides which of two languages survives, and not only how fast the other one declines. Which language gains depends on who gives it status: later parenthood favours the language that is valued by young adults before they become parents.
+
+Demographers separate the tempo of fertility from its quantum\refn{2}, and the two have recently moved apart. Women in the United Kingdom born between 1959 and 1982 had between 1.81 and 1.94 children by the age of 40, while their mean age at childbearing rose from 27.4 to 29.0 years\refn{3} (Fig.~1a). The period mean age at childbearing rose from 26.8 years in 1970 to 30.9 in 2023\refn{4}, and in the Gaelic-speaking Western Isles of Scotland from about 27.6 in 1991 to 31.5 in 2023\refn{5}. Language transmission is also far from automatic: in Wales in 2021, 81\% of 3--4-year-olds living with two Welsh-speaking adults spoke Welsh, 40\% with one, and 7\% with none\refn{6}. A model of language survival should therefore let both the timing of births and the passing on of a language be set separately.
+
+We divide a population into four life stages: childhood (ages $0$ to $\Ei$), a pre-parental stage ($\Ei$ to $\Ew$), a parental stage ($\Ew$ to $\Ep$) and a post-parental stage ($\Ep$ to $L$). Stage $i$ lasts $D_i$ years and holds a share $n_i=D_i/L$ of the population, and people leave it at rate $\gamma_i=1/D_i$. Let $x_i$ be the share of the whole population that is in stage $i$ and speaks language A, and $p_i=x_i/n_i$ the proportion of stage $i$ that speaks it. Within each stage, people switch language according to the Abrams--Strogatz law\refn{1}, responding to the speakers of their own stage:
+\begin{equation}
+\frac{dx_i}{dt}=\gamma_{i-1}x_{i-1}-\gamma_i x_i + c_i n_i f_i(p_i),
+\end{equation}
+\begin{equation*}
+f_i(p)=s_i p^{a}(1-p)-(1-s_i)(1-p)^{a}p ,
+\end{equation*}
+for $i=2,3,4$. Here $c_i$ is the plasticity of stage $i$, $s_i$ the status of A in that stage and $a$ the volatility. Children are born to the parental stage at $1/L$ per year, and a share $T(p_3)$ of them start with A:
+\begin{equation}
+\frac{dx_1}{dt}=\frac{T(p_3)}{L}-\gamma_1 x_1 + c_1 n_1 f_1(p_1),
+\end{equation}
+\begin{equation}
+T(p)=\frac{s_{\mathrm b}\,p^{a_{\mathrm b}}}{s_{\mathrm b}\,p^{a_{\mathrm b}}+(1-s_{\mathrm b})(1-p)^{a_{\mathrm b}}} .
+\end{equation}
+With $s_{\mathrm b}=1/2$ and $a_{\mathrm b}=1$ each child simply takes the language of a randomly chosen parent.
+
+Births total $1/L$ per year whatever the stage lengths, so every person has the same number of children over a lifetime. Because people leave each stage at a constant rate, the mean age of a parent at a birth is $D_1+D_2+D_3=\Ep$. Delaying parenthood by $\delta$ years therefore means moving $\Ew$ and $\Ep$ together by $\delta$: the parental stage keeps its length, the pre-parental stage gets $\delta$ longer and the post-parental stage $\delta$ shorter. We set $\Ei=12$, $\Ew=19.4$, $\Ep=26.8$ (the UK in 1970) and $L=80$ years, so $\delta=4.1$ years reproduces 2023.
+
+Setting the derivatives to zero shows where delay can act. At an equilibrium, every stage satisfies
+\begin{equation}
+p_{i-1}-p_i+c_iD_if_i(p_i)=0,
+\end{equation}
+with $p_0=T(p_3)$, and stage 4 does not feed back into the others. Of $D_1$, $D_2$ and $D_3$, a delay changes only $D_2$, the time young adults spend switching before they have children. So a delay moves the equilibria unless switching in that stage vanishes there. In particular, if every stage gives A the same status ($s_i=s_{\mathrm b}=1/2$), the mixed equilibrium stays at $p_i=1/2$ and a delay can change only the speed of the dynamics.
+
+We took $a=1.31$, the value Abrams and Strogatz found across 42 regions\refn{1}, plasticities $c=(0.30,0.15,0.08,0.03)$ per year falling with age, $a_{\mathrm b}=a$, $s_{\mathrm b}=1/2$, and gave A a higher status only among young adults ($s_2=0.65$, all other $s_i=1/2$). As in the original model, both single-language states are stable and the mixed equilibrium is a saddle, but now the saddle moves with $\Ep$ (Fig.~1b). The share of the population that must speak A at the start for A to win (with every stage starting at the same proportion) falls from 0.466 at $\Ep=22.8$ to 0.364 at $\Ep=36.8$. Between the UK values for 1970 and 2023 it falls from 0.433 to 0.402. A community with 42\% A speakers loses A at the earlier timing and keeps it at the later one. The speed of the dynamics barely changes over the same range: falling from 30\% to 5\% A takes 97 years at $\Ep=26.8$ and 102 years at $\Ep=30.9$, and rising from 60\% to 95\% takes 105 and 98 years.
+
+For $a<1$ the picture changes: the single-language states become unstable and the mixed state is stable. Delay then moves the stable mix itself. With $a=a_{\mathrm b}=0.7$ the share speaking A rises from 0.584 to 0.616 between the 1970 and 2023 timings, and among parents from 0.608 to 0.645 (Fig.~1c).
+
+The direction of the effect held in every variant we tried (Fig.~1d): $a=1.06$ and $1.56$ (the reported range\refn{1}), plasticities halved or doubled, a linear birth law, and childhood ending at 16 rather than 12. The shift was largest for $a=1.06$, the value closest to 1 (0.087), and smallest when the status gap among young adults was narrow ($s_2=0.55$, 0.010). It reverses, weakly, when A's higher status lies in childhood or in the parental stage instead (Fig.~1d, bottom rows).
+
+The language that gains from later parenthood is therefore the one valued by people who have not yet become parents. For Scottish Gaelic, census data point both ways: where 5--25\% of a parish speaks Gaelic, school-age children are more than twice as likely to speak it as adults aged 25--49, but much of that gain is gone by the ages of 18 to 24\refn{7}. Whether later parenthood helps or harms such a language depends on which of these stages holds its status.
+
+The model is idealized. Because people leave stages at constant rates, parents' ages at a birth are spread with a standard deviation of at least $\Ep/\sqrt3\approx15$ years, against about 6 years in the data\refn{4}. The parameters illustrate the mechanism rather than being fitted to census series, and migration is ignored. Even so, the results suggest that the timing of family life, and not only its size, belongs with status\refn{1} among the forces that decide whether two languages can share a population.
+
+\vspace{6pt}
+\noindent{\bfseries Nathan Fairclough, Edward Schuster Bruce}\\
+{\itshape University of Washington, Seattle, Washington, USA}
+
+\vspace{6pt}
+{\fontsize{7}{8.5}\selectfont
+\noindent 1. Abrams, D. M. \& Strogatz, S. H. \textit{Nature} \textbf{424}, 900 (2003).\\
+2. Bongaarts, J. \& Feeney, G. \textit{Popul. Dev. Rev.} \textbf{24}, 271--291 (1998).\\
+3. Human Fertility Database, United Kingdom cohort data (Max Planck Institute for Demographic Research and Vienna Institute of Demography, 2025); www.humanfertility.org.\\
+4. United Nations. \textit{World Population Prospects 2024} (UN DESA, New York, 2024).\\
+5. National Records of Scotland. \textit{Births time series data}, Table BT.6 (2024).\\
+6. Welsh Government. \textit{Welsh language composition of households in Wales (Census 2021)} (Welsh Government, Cardiff).\\
+7. National Records of Scotland. \textit{Scotland's Census 2011: Gaelic language tables} AT\_004\_2001 and AT\_237\_2011 (2015).\\
+\textbf{Competing financial interests:} declared none.\par}
+
+\end{multicols}
+
+
+
+\end{document}
